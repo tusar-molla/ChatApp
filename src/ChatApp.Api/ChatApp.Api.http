@@ -1,0 +1,7 @@
+@api = http://localhost:5205
+
+### Register
+POST {{api}}/api/auth/register
+Content-Type: application/json
+
+{ "userName": "demo", "password": "<choose-a-password>" }
